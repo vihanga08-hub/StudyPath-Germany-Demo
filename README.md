@@ -1,6 +1,6 @@
 # StudyPath Germany — Public portfolio demo
 
-An independent, AI-assisted educational planner intended to help Sri Lankan students research German bachelor's programmes, plan application deadlines, estimate grade ranges and study costs, and organise personal application progress.
+An independent,  educational planner intended to help Sri Lankan students research German bachelor's programmes, plan application deadlines, estimate grade ranges and study costs, and organise personal application progress.
 
 This is a browser-only public demonstration of the frontend of the full-stack StudyPath Germany private project. It uses HTML, CSS, JavaScript, a bundled source-linked catalogue, and browser-local storage. There is no server or login in this demo. The original private project's TypeScript backend, database, live deadline-monitoring functions, and verification history are not published here. The public package excludes personal portraits, real individual grade examples, credentials, and private planner state.
 
@@ -12,7 +12,7 @@ Serve the folder using a static HTTP server, for example:
 python -m http.server 8000
 ```
 
-Open http://localhost:8000. This site uses relative URLs and can be served from a GitHub Pages project subpath. Publish from the main branch root using GitHub Pages.
+Open [http://localhost:8000](https://vihanga08-hub.github.io/StudyPath-Germany-Demo/). This site uses relative URLs and can be served from a GitHub Pages project subpath. Publish from the main branch root using GitHub Pages.
 
 ## Features
 
@@ -26,7 +26,7 @@ Open http://localhost:8000. This site uses relative URLs and can be served from 
 
 ## Project background and limitations
 
-The project was inspired by challenges in finding and organising German study information, including the December 2026 disruption to DAAD's information platforms. The original development and this public demonstration were AI-assisted learning work.
+The project was inspired by challenges in finding and organising German study information, including the December 2026 disruption to DAAD's information platforms. The original development and this public demonstration were learning work.
 
 The catalogue snapshot was reviewed 25 December 2026. It is incomplete, not an official live database, and historical workbook estimates are explicitly labelled as unverified. A/L grade estimates, eligibility screens, cost examples and reminders are illustrative, not official admissions assessments or visa advice. Confirm all requirements with the relevant institution. No admission, scholarship or visa decision is guaranteed.
 
