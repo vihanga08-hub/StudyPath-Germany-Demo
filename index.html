@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore German bachelor's programmes, plan deadlines, estimate grades and track applications.">
+<meta name="theme-color" content="#142536"><title>StudyPath Germany — University planner</title>
+<link rel="stylesheet" href="./style.css">
+<link rel="stylesheet" href="./ui.css">
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+<button id="nav-scrim" class="nav-scrim" aria-label="Close menu" tabindex="-1"></button>
+<div class="shell">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#dashboard" aria-label="StudyPath Germany home"><div class="logo">SP<span></span></div><div><strong>StudyPath</strong><span class="brand-country">Germany</span></div></a>
+    <div class="intake"><span class="flag" aria-hidden="true"></span><div><strong>Winter 2027/28</strong><small>International applicants</small></div><span class="ui-icon" data-i="calendar-days" aria-hidden="true"></span></div>
+    <nav aria-label="Primary navigation" id="nav">
+      <details class="nav-group" open><summary>WORKSPACE<span class="nav-chevron" aria-hidden="true"></span></summary>
+        <button data-page="dashboard"><span class="ui-icon navicon" data-i="layout-dashboard" aria-hidden="true"></span><span class="nav-label">Overview</span></button>
+        <button data-page="finder"><span class="ui-icon navicon" data-i="sparkles" aria-hidden="true"></span><span class="nav-label">Smart finder</span></button>
+        <button data-page="explore"><span class="ui-icon navicon" data-i="search" aria-hidden="true"></span><span class="nav-label">Find programmes</span><span class="nav-count" id="nav-count"></span></button>
+        <button data-page="map"><span class="ui-icon navicon" data-i="map-pin" aria-hidden="true"></span><span class="nav-label">University map</span></button>
+        <button data-page="deadlines"><span class="ui-icon navicon" data-i="calendar-days" aria-hidden="true"></span><span class="nav-label">Deadlines</span></button>
+        <button data-page="reminders"><span class="ui-icon navicon" data-i="bell" aria-hidden="true"></span><span class="nav-label">Reminders</span><span class="nav-count reminder-nav-count" id="nav-reminders" hidden></span></button>
+        <button data-page="applications"><span class="ui-icon navicon" data-i="folder-kanban" aria-hidden="true"></span><span class="nav-label">My applications</span><span class="nav-count" id="nav-apps"></span></button>
+      </details>
+      <details class="nav-group" open><summary>TOOLS<span class="nav-chevron" aria-hidden="true"></span></summary>
+        <button data-page="compare"><span class="ui-icon navicon" data-i="columns-2" aria-hidden="true"></span><span class="nav-label">Compare</span></button>
+        <button data-page="budget"><span class="ui-icon navicon" data-i="wallet" aria-hidden="true"></span><span class="nav-label">Study costs</span></button>
+        <button data-page="calculators"><span class="ui-icon navicon" data-i="calculator" aria-hidden="true"></span><span class="nav-label">Calculators</span></button>
+        <button data-page="roadmap"><span class="ui-icon navicon" data-i="route" aria-hidden="true"></span><span class="nav-label">Student roadmap</span></button>
+        <button data-page="documents"><span class="ui-icon navicon" data-i="list-checks" aria-hidden="true"></span><span class="nav-label">Documents</span></button>
+        <button data-page="report"><span class="ui-icon navicon" data-i="chart-no-axes-combined" aria-hidden="true"></span><span class="nav-label">Progress report</span></button>
+      </details>
+      <details class="nav-group" open><summary>RESOURCES<span class="nav-chevron" aria-hidden="true"></span></summary>
+        <button data-page="scholarships"><span class="ui-icon navicon" data-i="graduation-cap" aria-hidden="true"></span><span class="nav-label">Scholarships</span></button>
+        <button data-page="guide"><span class="ui-icon navicon" data-i="book-open" aria-hidden="true"></span><span class="nav-label">Application guide</span></button>
+        <button data-page="about"><span class="ui-icon navicon" data-i="info" aria-hidden="true"></span><span class="nav-label">About</span></button>
+      </details>
+      <details class="nav-group" open><summary>DATA SOURCES<span class="nav-chevron" aria-hidden="true"></span></summary>
+        <button data-page="sources"><span class="ui-icon navicon" data-i="database" aria-hidden="true"></span><span class="nav-label">Catalogue sources</span></button>
+      </details>
+    </nav>
+    <div class="side-footer"><button id="theme-toggle" class="side-action" aria-label="Switch appearance"><span class="ui-icon" data-i="sun-moon" aria-hidden="true"></span><span>Switch appearance</span></button><div class="local-note"><span class="local-dot"></span> <div><strong>Personal workspace</strong><small>Progress stays in this browser.</small></div></div></div>
+  </aside>
+  <main class="main">
+    <header class="topbar">
+      <div class="top-left"><button class="iconbtn mobile-menu" id="menu" aria-controls="sidebar" aria-expanded="false" aria-label="Open menu"><span class="ui-icon" data-i="menu" aria-hidden="true"></span></button><span class="breadcrumb"><span>StudyPath</span><i aria-hidden="true">/</i><strong id="crumb">Overview</strong></span></div>
+      <div class="top-actions"><button class="search-launch" id="top-search" aria-label="Search pages and programmes"><span class="ui-icon" data-i="search" aria-hidden="true"></span><span class="search-launch-label">Search anything</span><kbd>Ctrl K</kbd></button><button class="top-intake" data-go="deadlines"><span class="ui-icon" data-i="calendar-days" aria-hidden="true"></span><span>Winter 2027</span></button><button class="language-switch" data-action="language" aria-label="Switch Sinhala or English"><span class="ui-icon" data-i="languages" aria-hidden="true"></span><strong id="lang-label">EN</strong><span class="lang-other" id="lang-other">සිංහල</span></button></div>
+    </header>
+    <section id="content" tabindex="-1" aria-live="polite"></section>
+    <footer class="footer">Public portfolio demo · Independent planning tool · Not affiliated with German universities or authorities. <span>Source records reviewed 25 Dec 2026. · <a href="#about">About the project</a> · <a href="#disclaimer">Disclaimer</a></span></footer>
+  </main>
+</div>
+<dialog id="dialog"><div id="dialog-content"></div></dialog>
+<div id="toast" role="status"></div>
+<script type="module" src="./app.js"></script>
+</body>
+</html>
